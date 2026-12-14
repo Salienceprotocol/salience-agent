@@ -7,11 +7,11 @@ to a new session.
 
 ## Install
 
-Not yet published on PyPI: install from source.
+Live on GitHub. Install with Python 3.9+ and Git (a PyPI package follows):
 
 ```bash
-pip install -e ../salience-management   # the scoring library (no dependencies), from its source folder
-pip install -e .
+pip install "git+https://github.com/Salienceprotocol/salience-management.git"   # the scoring library (no dependencies)
+pip install "git+https://github.com/Salienceprotocol/salience-agent.git"
 salience-agent install --hook           # in your project: adds /fresh and a size warning
 ```
 
